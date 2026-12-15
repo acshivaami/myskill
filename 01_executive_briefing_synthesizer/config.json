@@ -1,0 +1,22 @@
+{
+  "skill_id": "01_executive_briefing_synthesizer",
+  "name": "executive-briefing-synthesizer",
+  "display_name": "Executive Briefing Synthesizer",
+  "version": "1.0.0",
+  "category": "executive-intelligence",
+  "defaults": {
+    "target_read_time_minutes": 5,
+    "target_word_count": 500,
+    "max_key_messages": 3,
+    "output_format": "markdown",
+    "tone": "executive-concise"
+  },
+  "triggers": [
+    "executive briefing",
+    "c-suite summary",
+    "board digest",
+    "leadership recap",
+    "strategic update",
+    "executive summary"
+  ]
+}
